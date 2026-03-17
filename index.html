@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Jugadores del Madrid</h1>
+    <ol id="lista-jugadores"></ol>
+
+    <script>
+        let jugadores = ["Mbappe","Raul", "Casillas", "Zidane","Cristiano Ronaldo"];
+        
+        let nuevoJugador = prompt("Nombre del fichaje");
+        jugadores.push(nuevoJugador); // ❗ aquí faltaba meter la variable
+
+        for (let i = 0; i < jugadores.length; i++) {
+            let mili = document.createElement("li");
+
+            if (jugadores[i] == "Zidane") {
+                mili.setAttribute("style","color:red");
+            }
+
+            mili.innerHTML = jugadores[i];
+            document.getElementById("lista-jugadores").appendChild(mili);
+        }
+    </script>
+</body>
+</html>
